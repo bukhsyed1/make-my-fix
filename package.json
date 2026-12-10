@@ -1,0 +1,29 @@
+{
+  "name": "make-my-fix",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Make My Fix - measure-to-fit repair parts for Bambu Lab printer owners. Client-side only.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "release": "npm test && npm run build && node scripts/snapshot-release.mjs",
+    "keygen": "node scripts/keygen.mjs"
+  },
+  "dependencies": {
+    "@noble/ed25519": "^3.3.0",
+    "fflate": "^0.8.4",
+    "manifold-3d": "^4.0.0",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/three": "^0.187.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2",
+    "vitest": "^5.1.2"
+  }
+}

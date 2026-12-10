@@ -1,0 +1,14 @@
+node_modules/
+dist/
+releases/
+keys/
+*.log
+.DS_Store
+
+# local tool settings and secrets
+.claude/
+.env
+.env.*
+*.pem
+*.key
+
