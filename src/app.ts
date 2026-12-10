@@ -24,6 +24,7 @@ function unitsToggle(): HTMLElement {
 
 export function mountApp(root: HTMLElement) {
   main = h('main', { id: 'main', tabindex: '-1' });
+  root.replaceChildren(); // drop the pre-rendered page that crawlers and first paint see
   root.append(
     h('a', { class: 'skip', href: '#main', onclick: (e: Event) => { e.preventDefault(); main.focus(); } }, 'Skip to content'),
     h(
@@ -34,7 +35,7 @@ export function mountApp(root: HTMLElement) {
       unitsToggle(),
     ),
     main,
-    h('footer', { class: 'footer' }, h('span', null, icon('lock'), PRIVACY_LINE), h('a', { href: '#/about' }, 'Privacy & safety'), h('span', { class: 'muted' }, 'Independent app - not made or endorsed by Bambu Lab.')),
+    h('footer', { class: 'footer' }, h('span', null, icon('lock'), PRIVACY_LINE), h('a', { href: '/parts/' }, 'All parts'), h('a', { href: '#/about' }, 'Privacy & safety'), h('span', { class: 'muted' }, 'Independent app - not made or endorsed by Bambu Lab.')),
   );
   installRangeFill(root);
   window.addEventListener('hashchange', route);
@@ -73,7 +74,7 @@ function route() {
   const params = new URLSearchParams(query ?? '');
   switch (seg[0] ?? '') {
     case '':
-      document.title = 'Make My Fix - measure-to-fit repair parts';
+      document.title = 'Make My Fix - 3D print replacement parts that fit';
       return renderHome(main, params.get('q') ?? '');
     case 'calibrate':
       document.title = 'Calibrate your printer - Make My Fix';
