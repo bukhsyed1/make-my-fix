@@ -1,4 +1,4 @@
-# Builds the static site and publishes it to GitHub Pages (makemyfix.com) on every push to main.
+# Builds the static site and publishes it to GitHub Pages (a backup copy at bukhsyed1.github.io/make-my-fix; the main site is hosted on Hostinger) on every push to main.
 name: Deploy to GitHub Pages
 
 on:

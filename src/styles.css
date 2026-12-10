@@ -1,4 +1,4 @@
-﻿/* VOICE   work tool, calm and exact
+/* VOICE   work tool, calm and exact
    IDEA    an engineering datasheet for a spare part: light title band, exact panels, dimension callouts
    PICTURE the live 3D part on a blueprint-grid stage
    COLOUR  light only: white ground, warm-neutral zones, near-black ink, vivid orange for action, blue for dimensions
@@ -81,7 +81,7 @@ strong { font-weight: 650; }
 .topbar { display: flex; align-items: center; gap: 20px; padding: 0 max(20px, 3vw); min-height: 64px; background: color-mix(in srgb, var(--surface) 86%, transparent); backdrop-filter: saturate(1.6) blur(12px); -webkit-backdrop-filter: saturate(1.6) blur(12px); border-bottom: 1px solid var(--line); position: sticky; top: 0; z-index: 20; flex-wrap: wrap; }
 .brand { font-family: var(--font-display); font-weight: 700; font-size: 1.12rem; letter-spacing: -0.02em; color: var(--text); text-decoration: none; display: flex; align-items: center; gap: 10px; }
 .brand:hover { color: var(--text); }
-.logo { display: inline-grid; place-items: center; width: 32px; height: 32px; border-radius: 9px; background: var(--accent); color: var(--accent-ink); }
+.logo { display: inline-grid; place-items: center; width: 32px; height: 32px; border-radius: 9px; background: linear-gradient(135deg, #f7953f, #e2580f); color: #fff; box-shadow: 0 1px 2px rgba(226, 88, 15, 0.25), inset 0 1px 0 rgba(255, 255, 255, 0.18); }
 .logo svg { width: 19px; height: 19px; }
 .topnav { display: flex; gap: 2px; flex: 1; flex-wrap: wrap; }
 .topnav a { color: var(--muted); text-decoration: none; padding: 8px 12px; border-radius: 8px; font-weight: 550; font-size: 0.95rem; transition: color 0.15s, background 0.15s; }

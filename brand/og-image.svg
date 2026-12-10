@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f7953f"/><stop offset="1" stop-color="#e2580f"/></linearGradient></defs>
+<defs>
+  <radialGradient id="peach" cx="0.85" cy="0.1" r="0.75"><stop offset="0" stop-color="#ffe2cc"/><stop offset="1" stop-color="#fffaf6" stop-opacity="0"/></radialGradient>
+  <radialGradient id="blue" cx="0.05" cy="1" r="0.6"><stop offset="0" stop-color="#e3ecff"/><stop offset="1" stop-color="#fffaf6" stop-opacity="0"/></radialGradient>
+  <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.6" fill="#e6ddd3"/></pattern>
+  <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0"><stop offset="0.35" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff" stop-opacity="1"/></linearGradient>
+  <mask id="m"><rect width="1200" height="630" fill="url(#fade)"/></mask>
+</defs>
+<rect width="1200" height="630" fill="#fffaf6"/>
+<rect width="1200" height="630" fill="url(#peach)"/>
+<rect width="1200" height="630" fill="url(#blue)"/>
+<rect width="1200" height="630" fill="url(#dots)" mask="url(#m)"/>
+<g transform="translate(88 84)">
+  <rect width="76" height="76" rx="18" fill="url(#g)"/>
+  <path transform="translate(9.3 5.6) scale(2.6)" d="M14.7 6.3a4 4 0 0 0-5.4 5.2L4 16.8V20h3.2l5.3-5.3a4 4 0 0 0 5.2-5.4l-2.4 2.4-2.3-.6-.6-2.3z" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="98" y="52" font-family="Space Grotesk" font-weight="700" font-size="40" letter-spacing="-0.8" fill="#18181b">Make My Fix</text>
+</g>
+<text x="86" y="280" font-family="Space Grotesk" font-weight="700" font-size="74" letter-spacing="-2.2" fill="#18181b">Something broke?</text>
+<text x="86" y="364" font-family="Space Grotesk" font-weight="700" font-size="74" letter-spacing="-2.2" fill="#f26b1d">Print the part that fits.</text>
+<text x="88" y="414" font-family="Inter" font-weight="400" font-size="26" fill="#6b6b76">Measure-to-fit repair parts for Bambu Lab printers. Ready for Bambu Studio.</text>
+<g transform="translate(88 452)"><rect width="168" height="52" rx="26" fill="#fff" stroke="#ece6df"/><circle cx="28" cy="26" r="5" fill="#f26b1d"/><text x="44" y="33" font-family="Inter" font-weight="600" font-size="21" fill="#18181b">STL + 3MF</text></g><g transform="translate(272 452)"><rect width="196" height="52" rx="26" fill="#fff" stroke="#ece6df"/><circle cx="28" cy="26" r="5" fill="#f26b1d"/><text x="44" y="33" font-family="Inter" font-weight="600" font-size="21" fill="#18181b">Fit-test first</text></g><g transform="translate(484 452)"><rect width="236" height="52" rx="26" fill="#fff" stroke="#ece6df"/><circle cx="28" cy="26" r="5" fill="#f26b1d"/><text x="44" y="33" font-family="Inter" font-weight="600" font-size="21" fill="#18181b">Nothing uploaded</text></g>
+<text x="1112" y="568" text-anchor="end" font-family="Inter" font-weight="500" font-size="24" fill="#6b6b76">makemyfix.com</text>
+</svg>
