@@ -3,6 +3,7 @@ import { disposeCalibrate, renderCalibrate } from './ui/calibrate';
 import { clear, h, icon } from './ui/dom';
 import { installRangeFill } from './ui/range-fill';
 import { renderHome } from './ui/home';
+import { SHOP_OPEN } from './config';
 import { renderAbout, renderLicence, renderPricing } from './ui/pages';
 import { currentUnits, onUnitsChange, toggleUnits } from './ui/units';
 import { STEPS, Wizard, PRIVACY_LINE, type StepName } from './ui/wizard';
@@ -29,7 +30,7 @@ export function mountApp(root: HTMLElement) {
       'header',
       { class: 'topbar' },
       h('a', { class: 'brand', href: '#/' }, h('span', { class: 'logo', 'aria-hidden': 'true' }, icon('mark')), 'Make My Fix'),
-      h('nav', { class: 'topnav', 'aria-label': 'Main' }, h('a', { href: '#/' }, 'Parts'), h('a', { href: '#/calibrate' }, 'Calibrate'), h('a', { href: '#/pricing' }, 'Pricing'), h('a', { href: '#/licence' }, 'Licence')),
+      h('nav', { class: 'topnav', 'aria-label': 'Main' }, h('a', { href: '#/' }, 'Parts'), h('a', { href: '#/calibrate' }, 'Calibrate'), ...(SHOP_OPEN ? [h('a', { href: '#/pricing' }, 'Pricing'), h('a', { href: '#/licence' }, 'Licence')] : [])),
       unitsToggle(),
     ),
     main,

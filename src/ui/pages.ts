@@ -1,5 +1,5 @@
 import { PRICING } from '../core/constants';
-import { BUY_COMMERCIAL_URL, BUY_PRO_URL } from '../config';
+import { BUY_COMMERCIAL_URL, BUY_PRO_URL, SHOP_OPEN } from '../config';
 import { applyLicence, licence, removeLicence } from '../licence/entitlement';
 import { PARTS } from '../parts/index';
 import { h } from './dom';
@@ -17,7 +17,9 @@ export function renderPricing(root: HTMLElement) {
         h('div', { class: 'tier featured' }, h('h2', null, 'Pro pack'), h('p', { class: 'price' }, PRICING.pro), h('ul', null, h('li', null, `All ${PARTS.length}+ parts`), h('li', null, 'All presets'), h('li', null, 'Custom port mode on the Pi enclosure'), h('li', null, 'Future part drops')), buy(BUY_PRO_URL, 'Get Pro')),
         h('div', { class: 'tier' }, h('h2', null, 'Commercial licence'), h('p', { class: 'price' }, PRICING.commercial), h('ul', null, h('li', null, 'Everything in Pro'), h('li', null, 'Right to sell prints made with the tool')), buy(BUY_COMMERCIAL_URL, 'Get Commercial')),
       ),
-      h('p', null, 'You receive a licence key by email from the store. Paste it on the ', h('a', { href: '#/licence' }, 'licence page'), ' - it is checked on your device, with no account and no server.'),
+      SHOP_OPEN
+        ? h('p', null, 'You receive a licence key by email from the store. Paste it on the ', h('a', { href: '#/licence' }, 'licence page'), ' - it is checked on your device, with no account and no server.')
+        : h('p', null, 'The Pro pack is not on sale yet. Everything in the free core works today, with full-quality files.'),
       h('p', { class: 'muted' }, 'Free exports are complete, full-quality files. Pro adds parts and presets; it never changes the quality of a free file.'),
     ),
   );

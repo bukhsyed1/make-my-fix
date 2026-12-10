@@ -6,6 +6,7 @@ import type { GeometryMode, GeometryResult, ParamDef, ParamValue, Params, PartDe
 import { WARNINGS } from '../core/warnings';
 import { diagramFor } from '../diagrams/index';
 import { download, make3mf, makeStls } from '../export/files';
+import { SHOP_OPEN } from '../config';
 import { canExport, onLicenceChange } from '../licence/entitlement';
 import { clampParam, defaults, getPart, isVisible } from '../parts/index';
 import { announce, clear, debounce, h, svgNode } from './dom';
@@ -272,7 +273,10 @@ export class Wizard {
 
   private proNotice(): HTMLElement | null {
     if (canExport(this.def)) return null;
-    return h('div', { class: 'pro-notice' }, h('strong', null, 'Pro part. '), 'You can measure and preview it now. Printing files for this part come with the one-time Pro pack. ', h('a', { href: '#/pricing' }, 'See pricing'), ' or ', h('a', { href: '#/licence' }, 'enter a key'), '.');
+    return h('div', { class: 'pro-notice' }, h('strong', null, 'Pro part. '), 'You can measure and preview it now. ',
+      ...(SHOP_OPEN
+        ? ['Printing files for this part come with the one-time Pro pack. ', h('a', { href: '#/pricing' }, 'See pricing'), ' or ', h('a', { href: '#/licence' }, 'enter a key'), '.']
+        : ['Printing files for this part will come with the one-time Pro pack, coming soon. ', h('a', { href: '#/' }, 'Browse the free parts'), '.']));
   }
 
   private identify(): HTMLElement[] {
